@@ -1,4 +1,109 @@
 <!doctype html>
-<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Admin Dashboard · KELAS1ATI</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Unbounded:wght@600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="/admin/css/admin.css"></head>
-<body class="admin-body"><div class="admin-layout"><aside class="sidebar" id="sidebar"><a class="admin-brand" href="/"><span class="brand-mark">1</span><span>KELAS<b>1ATI</b></span></a><div class="side-label">WORKSPACE</div><nav id="side-nav"><button class="side-link active" data-page="dashboard">▦ <span>Dashboard</span></button><div class="side-label">CONTENT</div><button class="side-link" data-page="gallery">▧ <span>Galeri Foto</span></button><button class="side-link" data-page="videos">▷ <span>Video Dokumentasi</span></button><button class="side-link" data-page="announcements">▤ <span>Pengumuman</span></button><button class="side-link" data-page="students">♙ <span>Anggota Kelas</span></button><button class="side-link" data-page="schedules">▦ <span>Jadwal Pelajaran</span></button><button class="side-link" data-page="materials">▣ <span>Materi Pembelajaran</span></button><div class="side-label">ACCOUNT</div><button class="side-link" data-page="settings">⚙ <span>Pengaturan Admin</span></button></nav><div class="sidebar-bottom"><a href="/" class="side-link">↗ <span>Lihat Website</span></a><button id="logout-btn" class="side-link logout">⇥ <span>Keluar</span></button></div></aside>
-<main class="admin-main"><header class="topbar"><button class="mobile-menu" id="mobile-menu" aria-label="Buka menu">☰</button><div><p class="eyebrow">KELAS1ATI MANAGEMENT</p><h1 id="page-title">Dashboard</h1></div><div class="admin-user"><span class="user-avatar">A</span><span><b id="admin-email">Administrator</b><small>Admin</small></span></div></header><div class="admin-content" id="admin-content"><div class="loading">Memuat dashboard...</div></div></main></div><div id="toast" class="toast" role="status"></div><dialog id="editor-dialog" class="editor-dialog"><form id="editor-form"><div class="dialog-head"><div><p class="eyebrow">CONTENT EDITOR</p><h2 id="editor-title">Tambah Konten</h2></div><button type="button" class="icon-btn" id="close-dialog">✕</button></div><div id="editor-fields" class="editor-fields"></div><div class="dialog-actions"><button type="button" class="btn-ghost" id="cancel-editor">Batal</button><button class="btn-primary" type="submit">Simpan Konten</button></div></form></dialog><script type="module" src="/admin/js/admin.js"></script></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KELAS1ATI — One Class, One Story, One Journey</title>
+  <meta name="description" content="The digital home of KELAS1ATI: announcements, class schedule, learning materials, photos and videos of our journey.">
+  <meta name="theme-color" content="#141a4a">
+  <meta property="og:title" content="KELAS1ATI — One Class, One Story, One Journey">
+  <meta property="og:description" content="The digital home of KELAS1ATI: announcements, class schedule, learning materials, photos and videos of our journey.">
+  <meta property="og:image" content="/.netlify/images?url=/img/hero.png&w=1200&fm=jpg">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Unbounded:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+  <script type="module" src="/js/pages/home.js"></script>
+</head>
+<body>
+  <header id="site-header"></header>
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="load-in">
+          <span class="sticker"><span class="dot">✦</span> Applied IT · Class of 2026</span>
+          <h1 class="hero-title"><span class="k">KELAS</span><span class="a">1ATI</span></h1>
+          <p class="hero-tagline">One Class, One Story, <span>One Journey</span> Towards the Future.</p>
+          <p class="hero-intro" id="hero-intro">Eighteen first-year students of Applied Information Technology, one shared notebook. Here you'll find our announcements, timetable, course materials and the moments we don't want to forget.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="/announcements">See latest news <svg class="ic ic-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+            <a class="btn btn-ghost" href="/schedule">This week's schedule</a>
+          </div>
+        </div>
+        <div class="collage" aria-label="Class photo collage">
+          <figure class="polaroid p1"><img src="/.netlify/images?url=/img/hero.png&w=760&fm=webp" alt="KELAS1ATI students on the campus steps" fetchpriority="high"><figcaption>first week · aug 2026</figcaption></figure>
+          <figure class="polaroid p2"><img src="/.netlify/images?url=/img/study-group.png&w=560&fm=webp" alt="Study circle in the library"><figcaption>wednesday study circle</figcaption></figure>
+          <figure class="polaroid p3"><img src="/.netlify/images?url=/img/celebration.png&w=600&fm=webp" alt="Class bonding night"><figcaption>malam keakraban</figcaption></figure>
+          <figure class="polaroid p4"><img src="/.netlify/images?url=/img/sports-day.png&w=460&fm=webp" alt="Futsal match"><figcaption>futsal cup</figcaption></figure>
+          <div class="badge-float"><span><b>18</b>students<br>one story</span></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track" id="marquee"></div>
+    </div>
+
+    <section class="section">
+      <div class="container">
+        <div class="stats" id="stats"></div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="container intro-grid">
+        <div class="reveal">
+          <p class="eyebrow">About the class</p>
+          <p class="big">We're a first-year cohort that <mark>learns by building</mark> — and keeps the receipts.</p>
+          <div class="values" id="values"></div>
+        </div>
+        <div class="reveal">
+          <p id="intro-text" style="font-size:17px;color:var(--ink-2)"></p>
+          <p style="margin-top:22px"><a class="link-arrow" href="/profile">Read our class profile <svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="section-head">
+          <div><p class="eyebrow">Featured photos</p><h2>Moments we <span>kept</span></h2></div>
+          <a class="link-arrow" href="/gallery">Open the gallery →</a>
+        </div>
+        <div class="bento" id="featured-photos"></div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="section-head">
+          <div><p class="eyebrow">Latest announcements</p><h2>What's <span>new</span> this week</h2></div>
+          <a class="link-arrow" href="/announcements">All announcements →</a>
+        </div>
+        <div class="ann-cards" id="latest-ann"></div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="section-head">
+          <div><p class="eyebrow">Featured videos</p><h2>Press <span>play</span> on our story</h2></div>
+          <a class="link-arrow" href="/videos">All videos →</a>
+        </div>
+        <div class="video-feature" id="featured-videos"></div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="section-head">
+          <div><p class="eyebrow">Quick navigation</p><h2>Jump <span>anywhere</span></h2></div>
+        </div>
+        <nav class="quick" id="quick-nav" aria-label="Website sections"></nav>
+      </div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+</body>
+</html>

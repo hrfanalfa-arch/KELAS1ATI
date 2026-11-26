@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Learning Materials · KELAS1ATI</title>
+  <meta name="description" content="Download KELAS1ATI learning materials: lecture slides, notes, templates and lab files, organised by subject.">
+  <meta name="theme-color" content="#141a4a">
+  <meta property="og:title" content="Learning Materials · KELAS1ATI">
+  <meta property="og:description" content="Download KELAS1ATI learning materials: lecture slides, notes, templates and lab files, organised by subject.">
+  <meta property="og:image" content="/.netlify/images?url=/img/hero.png&w=1200&fm=jpg">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Unbounded:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+  <script type="module" src="/js/pages/materials.js"></script>
+</head>
+<body>
+  <header id="site-header"></header>
+  <main id="main">
+    <section class="page-hero">
+      <div class="container load-in">
+        <div>
+          <span class="sticker"><span class="dot">✦</span> Learning materials</span>
+          <h1>Shared <em>notes</em> &amp; files</h1>
+          <p class="lead">Slides, notes, templates and lab files from every course — sorted by subject, ready to download.</p>
+        </div>
+        <div class="page-hero-count"><b id="count">–</b><span>files</span></div>
+      </div>
+    </section>
+    <section>
+      <div class="container mat-layout">
+        <aside class="card subject-list" id="subjects" aria-label="Subjects"></aside>
+        <div>
+          <div class="toolbar">
+            <div class="chips" id="filters" role="group" aria-label="Filter by file type"></div>
+            <label class="search"><span class="visually-hidden">Search materials</span>
+              <svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.3-4.3"/></svg>
+              <input type="search" id="q" placeholder="Search file or topic…" autocomplete="off">
+            </label>
+          </div>
+          <p class="result-note" id="note" aria-live="polite"></p>
+          <div class="mat-list" id="list"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+</body>
+</html>
